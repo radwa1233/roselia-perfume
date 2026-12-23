@@ -1,18 +1,9 @@
 # Rosélia
 
-A perfume shop website. It is a demo: no real payment is taken and no order is shipped.
+Perfume shop website. Demo only, no real orders or payments.
 
-**Open it:** https://radwa1233.github.io/roselia-perfume/
+Live: https://radwa1233.github.io/roselia-perfume/
 
-## What it does
+Has search and filters, product pages, a cart, promo codes, checkout and accounts. Everything is saved in the browser.
 
-Search and filters, a page for each perfume, the bill, promo codes, checkout, and customer accounts. Accounts, the cart and the orders are saved only in the visitor's own browser.
-
-## What is where
-
-| Where | What is in it |
-|---|---|
-| `index.html` | The whole site: pages, style and code in one file |
-| `img/` | The pictures: `hero.jpg` and `feat.jpg` for the home page, `p1.jpg` to `p8.jpg` for the perfumes |
-
-Photos from Unsplash.
+The code is all in `index.html` and the pictures are in `img/`. Photos from Unsplash.
